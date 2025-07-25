@@ -55,8 +55,8 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ItsAlexIK&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsAlexIK&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
+  <img src="https://github-readme-stats-opal-mu-89.vercel.app/api?username=ItsAlexIK&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
+  <img src="https://github-readme-stats-opal-mu-89.vercel.app/api/top-langs/?username=ItsAlexIK&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
 </div>
 
 ---
